@@ -9,7 +9,7 @@ Education:   M.Sc. Cybersecurity @ University of Aveiro *(1st year)*
              B.Sc. Computer & Software Engineering @ University of Aveiro
 Status:      Graduate student | Open to opportunities   
 Interests:   Software Engineering · Cybersecurity · Networks
-Athlete:     Canoeist 🛶 | 7 years federated | 3rd place K2 Mixed 500m @ CNU 2024/25
+Athlete:     Kayaker 🛶 | 7 years federated | 3rd place K2 Mixed 500m @ CNU 2024/25
 Languages:   Portuguese (native) · English (B2) · Spanish (A2)
 ```
 
